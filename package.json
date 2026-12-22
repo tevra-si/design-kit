@@ -77,9 +77,9 @@
     "@types/pngjs": "6.0.5",
     "@types/jsdom": "^27.0.0",
     "jsdom": "30.1.2",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3",
-    "lighthouse": "13.0.3"
+    "lighthouse": "13.9.1"
   },
   "peerDependencies": {
     "lighthouse": ">=13.0.0 <14"
